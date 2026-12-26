@@ -1,17 +1,112 @@
 [
   {
-    "src": "media/01-team-in-perus.jpg",
+    "src": "media/01-Our-team-in-Perus.jpg",
     "video": false,
-    "caption": "Team in perus"
+    "caption": "Our team in Perus"
   },
   {
-    "src": "media/02-perus-rooftops.jpg",
+    "src": "media/02-View-across-Perus.jpg",
+    "video": false,
+    "caption": "View across Perus"
+  },
+  {
+    "src": "media/03-Perus-rooftops.jpg",
     "video": false,
     "caption": "Perus rooftops"
   },
   {
-    "src": "media/03-interview-with-nine.jpg",
+    "src": "media/04-Interview-with-Nine.jpg",
     "video": false,
-    "caption": "Interview with nine"
+    "caption": "Interview with Nine"
+  },
+  {
+    "src": "media/05-Team-KMAP-brainstorming.jpg",
+    "video": false,
+    "caption": "Team KMAP brainstorming"
+  },
+  {
+    "src": "media/06-Team-KMAP-checking-our-work.jpg",
+    "video": false,
+    "caption": "Team KMAP checking our work"
+  },
+  {
+    "src": "media/07-Hanging-out-with-friends.jpg",
+    "video": false,
+    "caption": "Hanging out with friends"
+  },
+  {
+    "src": "media/08-Elevator-group-selfie.jpg",
+    "video": false,
+    "caption": "Elevator group selfie"
+  },
+  {
+    "src": "media/09-At-the-Museum-of-Tomorrow.jpg",
+    "video": false,
+    "caption": "At the Museum of Tomorrow"
+  },
+  {
+    "src": "media/10-Hillside-homes-below-Christ-the-Redeemer.jpg",
+    "video": false,
+    "caption": "Hillside homes below Christ the Redeemer"
+  },
+  {
+    "src": "media/11-Paddleboarders-before-sunrise.jpg",
+    "video": false,
+    "caption": "Paddleboarders before sunrise"
+  },
+  {
+    "src": "media/12-Watching-the-sunrise-on-Copacabana.jpg",
+    "video": false,
+    "caption": "Watching the sunrise on Copacabana"
+  },
+  {
+    "src": "media/13-Sunrise-over-the-ocean.jpg",
+    "video": false,
+    "caption": "Sunrise over the ocean"
+  },
+  {
+    "src": "media/14-UF-Hack-in-Brazil-group.jpg",
+    "video": false,
+    "caption": "UF Hack in Brazil group"
+  },
+  {
+    "src": "media/15-Team-KMAP-wins-the-hackathon.jpg",
+    "video": false,
+    "caption": "Team KMAP wins the hackathon"
+  },
+  {
+    "src": "media/16-View-of-Sugarloaf-selfie.jpg",
+    "video": false,
+    "caption": "View of Sugarloaf selfie"
+  },
+  {
+    "src": "media/17-Rodrigo-de-Freitas-Lagoon.jpg",
+    "video": false,
+    "caption": "Rodrigo de Freitas Lagoon"
+  },
+  {
+    "src": "media/18-Selfie-with-Christ-the-Redeemer.jpg",
+    "video": false,
+    "caption": "Selfie with Christ the Redeemer"
+  },
+  {
+    "src": "media/19-Inside-Sao-Bento-Monastery.jpg",
+    "video": false,
+    "caption": "Inside Sao Bento Monastery"
+  },
+  {
+    "src": "media/20-Royal-Portuguese-Reading-Room.jpg",
+    "video": false,
+    "caption": "Royal Portuguese Reading Room"
+  },
+  {
+    "src": "media/21-Rio-Metropolitan-Cathedral.jpg",
+    "video": false,
+    "caption": "Rio Metropolitan Cathedral"
+  },
+  {
+    "src": "media/22-Standing-on-the-Selaron-Steps.jpg",
+    "video": false,
+    "caption": "Standing on the Selaron Steps"
   }
 ]
